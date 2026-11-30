@@ -1,0 +1,10 @@
+jupyterlab
+pandas==3.0.2
+scikit-learn==1.8.0
+numpy
+matplotlib
+seaborn
+requests
+textblob
+kagglehub
+Babel

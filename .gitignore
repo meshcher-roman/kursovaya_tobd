@@ -1,0 +1,15 @@
+.env
+.env.*
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.csv
+*.csv.gz
+*.xml
+*.zip
+*.pdf
+*.docx
+*.rtf
+*.xlsx
+*.json
+!dashboard_assets/release_world.json
